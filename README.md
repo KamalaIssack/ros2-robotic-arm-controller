@@ -229,12 +229,12 @@ ros2 launch camera_status_node bringup.launch.py
 * Wrong action fields at runtime
   Edit MoveArm.action (Goal/Result/Feedback order as above), then clean rebuild:
 
-  
+ 
   cd ~/ros2_ws
   rm -rf build/ install/ log/
   colcon build --symlink-install
   source install/setup.bash
-  
+ 
 * No camera found
   Try indices 0..3; check v4l2-ctl --list-devices; confirm user is in video group.
 * Arm not moving
@@ -242,14 +242,13 @@ ros2 launch camera_status_node bringup.launch.py
 
 ---
 
-## Add screenshots (optional)
-
-Place images into assets/ and reference them:
+## screenshots 
 
 
-![Vision output](assets/vision.png)
-![Action server logs](assets/server.png)
-![Action client logs](assets/client.png)
+
+![Vision output](assets/vision.jpg)
+![Action server logs](assets/server.jpg)
+![Action client logs](assets/client.jpg)
 
 
 ---
