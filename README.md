@@ -1,7 +1,6 @@
 # ros2-robotic-arm-controller
 ROS 2 vision-driven action control of a DOFBOT arm (OpenCV + Actions)
 
-> Isaac:
 # ros2-robotic-arm-controller
 
 Vision-driven ROS 2 action control for a 6-DoF DOFBOT arm (Raspberry Pi 4 + OpenCV + Actions).
@@ -142,7 +141,7 @@ ros2-robotic-arm-controller/
 
 Clone this repo into your ROS 2 workspace src/ and build:
 
-> Isaac:
+
 # 1) In your ROS 2 workspace
 cd ~/ros2_ws/src
 git clone https://github.com/<your-user>/ros2-robotic-arm-controller.git
