@@ -205,3 +205,25 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+
+
+# ROS 2
+build/
+install/
+log/
+
+# Python (extra safety)
+__pycache__/
+*.py[cod]
+
+# Virtual envs
+.venv/
+venv/
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
